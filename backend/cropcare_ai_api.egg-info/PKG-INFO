@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: cropcare-ai-api
+Version: 1.0.0
+Summary: Local-first plant disease classification API and training pipeline
+Requires-Python: >=3.11
+Requires-Dist: fastapi==0.124.4
+Requires-Dist: uvicorn[standard]==0.38.0
+Requires-Dist: python-multipart==0.0.20
+Requires-Dist: Pillow>=11.0.0
+Requires-Dist: numpy>=2.0.0
+Requires-Dist: pandas>=2.2.0
+Requires-Dist: scikit-learn>=1.6.0
+Requires-Dist: torch>=2.6.0
+Requires-Dist: huggingface_hub>=0.27.0
+Provides-Extra: test
+Requires-Dist: pytest>=8.3.0; extra == "test"
+Requires-Dist: httpx>=0.28.0; extra == "test"

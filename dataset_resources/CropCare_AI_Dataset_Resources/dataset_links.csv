@@ -1,0 +1,11 @@
+priority,name,purpose,url,notes
+1,PlantVillage Dataset,Primary plant leaf disease classification,https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset,Recommended starting dataset; verify license and labels.
+2,New Plant Diseases Dataset (Augmented),Expanded plant disease classification,https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset,Check for duplicate/overlapping images with PlantVillage.
+3,PlantDoc Dataset,Real-world plant disease images,https://datasetninja.com/plantdoc,"Verify download route, license, and annotation format."
+4,Arecanut Plant Disease Dataset,Arecanut-specific disease classification,https://www.kaggle.com/datasets/sumanthsadiga/arecanut-plant-disease-dataset,Use if arecanut support is needed.
+5,Healthy vs Diseased Leaf Image Dataset,Binary healthy/diseased classification,https://www.kaggle.com/datasets/amandam1/healthy-vs-diseased-leaf-image-dataset,May not identify specific disease classes.
+6,Rice Leaf Diseases,Rice-specific disease classification,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,Use if rice disease recognition is in scope.
+7,Plant Pathology 2021 — Apple Diseases,Apple disease classification,https://www.kaggle.com/c/plant-pathology-2021-fgvc8,Review competition terms and labels.
+8,Citrus Leaf Disease Dataset,Citrus disease classification,https://data.mendeley.com/datasets/3f83gxmv57/2,"Verify current availability, license, and labels."
+9,Crop and Weed Detection,Separate crop/weed object-detection task,https://www.kaggle.com/datasets/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes,Not a leaf disease classification dataset.
+10,Kenya Crop Type Detection,Satellite crop-type classification,https://www.kaggle.com/datasets/warcoder/kenya-crop-type-detection,Separate task; not leaf disease diagnosis.

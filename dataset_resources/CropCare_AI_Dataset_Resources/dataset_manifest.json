@@ -1,0 +1,72 @@
+[
+  {
+    "priority": 1,
+    "name": "PlantVillage Dataset",
+    "purpose": "Primary plant leaf disease classification",
+    "url": "https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset",
+    "notes": "Recommended starting dataset; verify license and labels."
+  },
+  {
+    "priority": 2,
+    "name": "New Plant Diseases Dataset (Augmented)",
+    "purpose": "Expanded plant disease classification",
+    "url": "https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset",
+    "notes": "Check for duplicate/overlapping images with PlantVillage."
+  },
+  {
+    "priority": 3,
+    "name": "PlantDoc Dataset",
+    "purpose": "Real-world plant disease images",
+    "url": "https://datasetninja.com/plantdoc",
+    "notes": "Verify download route, license, and annotation format."
+  },
+  {
+    "priority": 4,
+    "name": "Arecanut Plant Disease Dataset",
+    "purpose": "Arecanut-specific disease classification",
+    "url": "https://www.kaggle.com/datasets/sumanthsadiga/arecanut-plant-disease-dataset",
+    "notes": "Use if arecanut support is needed."
+  },
+  {
+    "priority": 5,
+    "name": "Healthy vs Diseased Leaf Image Dataset",
+    "purpose": "Binary healthy/diseased classification",
+    "url": "https://www.kaggle.com/datasets/amandam1/healthy-vs-diseased-leaf-image-dataset",
+    "notes": "May not identify specific disease classes."
+  },
+  {
+    "priority": 6,
+    "name": "Rice Leaf Diseases",
+    "purpose": "Rice-specific disease classification",
+    "url": "https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases",
+    "notes": "Use if rice disease recognition is in scope."
+  },
+  {
+    "priority": 7,
+    "name": "Plant Pathology 2021 — Apple Diseases",
+    "purpose": "Apple disease classification",
+    "url": "https://www.kaggle.com/c/plant-pathology-2021-fgvc8",
+    "notes": "Review competition terms and labels."
+  },
+  {
+    "priority": 8,
+    "name": "Citrus Leaf Disease Dataset",
+    "purpose": "Citrus disease classification",
+    "url": "https://data.mendeley.com/datasets/3f83gxmv57/2",
+    "notes": "Verify current availability, license, and labels."
+  },
+  {
+    "priority": 9,
+    "name": "Crop and Weed Detection",
+    "purpose": "Separate crop/weed object-detection task",
+    "url": "https://www.kaggle.com/datasets/ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes",
+    "notes": "Not a leaf disease classification dataset."
+  },
+  {
+    "priority": 10,
+    "name": "Kenya Crop Type Detection",
+    "purpose": "Satellite crop-type classification",
+    "url": "https://www.kaggle.com/datasets/warcoder/kenya-crop-type-detection",
+    "notes": "Separate task; not leaf disease diagnosis."
+  }
+]

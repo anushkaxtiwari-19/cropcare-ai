@@ -1,0 +1,4 @@
+import { Activity, ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, BarChart3, BookOpen, Check, ChevronDown, ChevronRight, CircleHelp, Clock3, CloudUpload, Database, Download, ExternalLink, FileImage, FileSpreadsheet, FlaskConical, Gauge, Heart, ImagePlus, Info, Leaf, LoaderCircle, Menu, Microscope, Plus, ScanLine, Search, Settings2, ShieldCheck, Sparkles, Sprout, Trash2, Upload, X, Zap } from 'lucide-react'
+
+export const icons = { Activity, ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, BarChart3, BookOpen, Check, ChevronDown, ChevronRight, CircleHelp, Clock3, CloudUpload, Database, Download, ExternalLink, FileImage, FileSpreadsheet, FlaskConical, Gauge, Heart, ImagePlus, Info, Leaf, LoaderCircle, Menu, Microscope, Plus, ScanLine, Search, Settings2, ShieldCheck, Sparkles, Sprout, Trash2, Upload, X, Zap }
+export function Icon({ name, ...props }) { const Component = icons[name] || Leaf; return <Component aria-hidden="true" {...props} /> }

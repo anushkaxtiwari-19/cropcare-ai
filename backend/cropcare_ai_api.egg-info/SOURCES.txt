@@ -1,0 +1,13 @@
+pyproject.toml
+app/__init__.py
+app/catalog.py
+app/database.py
+app/datasets.py
+app/main.py
+app/model.py
+cropcare_ai_api.egg-info/PKG-INFO
+cropcare_ai_api.egg-info/SOURCES.txt
+cropcare_ai_api.egg-info/dependency_links.txt
+cropcare_ai_api.egg-info/requires.txt
+cropcare_ai_api.egg-info/top_level.txt
+tests/test_api.py

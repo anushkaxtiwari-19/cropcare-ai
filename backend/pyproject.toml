@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cropcare-ai-api"
+version = "1.0.0"
+description = "Local-first plant disease classification API and training pipeline"
+requires-python = ">=3.11"
+dependencies = ["fastapi==0.124.4", "uvicorn[standard]==0.38.0", "python-multipart==0.0.20", "Pillow>=11.0.0", "numpy>=2.0.0", "pandas>=2.2.0", "scikit-learn>=1.6.0", "torch>=2.6.0", "huggingface_hub>=0.27.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3.0", "httpx>=0.28.0"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

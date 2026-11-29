@@ -1,0 +1,39 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.sqlite3
+backend/data/raw/*
+!backend/data/raw/.gitkeep
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.onnx
+!backend/models/class_distribution.csv
+backend/data/cropcare.sqlite3
+frontend/node_modules/
+frontend/dist/
+
+# Local environment and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Local databases and datasets
+data/*.sqlite3
+data/*.db
+backend/data/
+dataset/
+datasets/
